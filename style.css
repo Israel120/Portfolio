@@ -1,6 +1,6 @@
 
 :root{
-     --primary-color: #607dd5;
+     --primary-color: #9babd8;
      --accent-color:rgb(0, 20, 10, 0.3);
      --accent-light-color:rgb(0, 20, 10, 0.6);
     --dark-color: #1e1e1e;
@@ -25,6 +25,16 @@ body{
     margin: 0;
 }
 
+.portfolio_logo{
+    font-size: 8rem;
+    color: #4d547e;
+    font-family: elemphant;
+   
+}
+.home_left{
+    padding-right: 1.8rem;
+}
+
 section{
     padding: 0.9rem;
    }
@@ -37,12 +47,14 @@ section{
     justify-content: center;
     margin: 0 ; 
     padding: 0;
-    
-   
 }
  section,.navigation {
     padding: 0;
    
+ }
+
+ .navigation_left{
+    padding-left: 3.5rem;
  }
 
 ul li {
@@ -50,6 +62,7 @@ ul li {
     padding: 1rem 1rem;
     justify-self: center;
     margin: 0.20rem auto;
+    transition: 0.3s;
     
 
 }
@@ -57,11 +70,47 @@ li a{
     color: var(--text-color);
     text-decoration: none;
     font-size: 2rem;
+    transition: 0.2s;
 }
+
 li a:hover{
-    color: rgba(155, 212, 32, 0.6);
+    color: rgba(72, 134, 216, 0.6);
     font-size: 1.9rem;
-    text-transform: uppercase;
+   
+}
+
+/* New added navigation dropdwon  menu for project */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background:var(--dark-color);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 250px;
+  display: none;
+  color: var(--text-color);
+  box-shadow: 0 5px 10px rgba(0,0,0,.1);
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+  border-radius: 10px;
+ 
+}
+
+.dropdown-menu li a {
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+
 }
 
    
@@ -105,6 +154,11 @@ li a:hover{
 }
 .btn--streched{
     padding: 1rem 2rem;
+    color: #fff;
+    display: flex;
+    justify-self: center
+
+    ;
     
    
     
@@ -124,7 +178,8 @@ li a:hover{
  /* Hero */
 
    .hero{
-    padding: 1rem auto;
+   
+    padding: 2rem;
     font-size: 1.5rem;
    
    }
@@ -134,23 +189,25 @@ li a:hover{
     text-shadow:  0px 1px;
     text-align: center;
     padding-bottom: 2rem;
+    color: var(--text-color);
    
    }
    
 
    .hero__heading{
-    color: var(--dark-color);
+   
     font-size: 3rem;
     text-align: center;
+    color: var(--text-color);
     
 
    }
    .hero__text{
-    padding: 0.50rem ;
+    padding: 1rem ;
     font-size: 2rem;
     color: var(--text-color);
-    font-style: italic;
-
+    line-height: 1.6;
+    
 
     
   
@@ -159,7 +216,7 @@ li a:hover{
       @media screen and (min-width:768px) {
     .hero{
         display: flex;
-        flex-direction: row;
+        justify-content: space-between;
         gap: 2rem;
     }  
 
@@ -174,6 +231,7 @@ li a:hover{
     .hero__head{
         font-size: 3.5rem;
         text-align: left;
+        color: var(--text-color);
 
     
     }
@@ -213,23 +271,32 @@ li a:hover{
 
 
    /* block */
+   .block__content{
+    display: block;
+   padding: 2rem;
+   }
+
    .block{
+    display: block;
     color:var(--text-color);
+    margin: 2rem auto;
     font-size: 2rem;
-    padding: 1rem;
+   
     
 
    }
 
    .block__heading{
-   color: var(--dark-color);
+  color: var(--text-color);
     font-size: 4rem;
     text-align: center;
+     padding: 2rem;
     
 
    }
-   .block__heading, p{
-    font-style: italic;
+   .block__heading{
+     padding: 2rem;
+    
    }
    .block--basic{
     margin-right: 10rem;
@@ -238,6 +305,7 @@ li a:hover{
    .block__rating{
     display: block;
     margin: 1rem auto;
+    padding: 2rem;
    }
    .input{
     display: block;
@@ -253,15 +321,63 @@ li a:hover{
     }
    }
 
+   /* Progress Bar  */
+
+
+   .progress {
+  width: 100%;
+  height: 10px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: #2563eb;
+  animation: fill 3s forwards;
+}
+
+.skills_block{
+    display: block;
+    gap: 2rem;
+    font-size: 2.5rem;
+}
+
+
+.html {
+  --width: 95%;
+}
+.css {
+  --width: 85%;
+}
+.JavaScript {
+  --width: 75%;
+}
+
+.progress-bar {
+  width: var(--width);
+}
+
+@keyframes fill {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--width);
+  }
+}
 
    /* card */
    .container{
     display: block;
     background:var(--text-color);
-    width: 260px;
+    
     border-radius: 5px;
     margin: 1rem 0;
     border: 0;
+    padding: 2rem;
    }
    
    .card{
@@ -281,7 +397,7 @@ li a:hover{
    .card__body{
     margin: 2rem auto;
     text-align: center;
-    padding: 1rem 1rem;
+    padding: 2rem 2rem;
     background: var(--accent-color);
     font-size: 1.5rem;
     color: var(--text-color);
@@ -328,8 +444,9 @@ li a:hover{
 
 
     .container{
-        width: 270px;
+        width: 280px;
         margin: 1rem auto ;
+        
     }
 
     
@@ -341,6 +458,12 @@ li a:hover{
     background: var(--dark-color);
     color: var(--text-color);
     clip-path: polygon(0% 0%, 100% 0%, 100% 98%, 0% 100%);
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    
+   
 }
 
 .footer__heading{
@@ -393,16 +516,32 @@ li a:hover{
    
 
 }
+.footer_width{
+   text-align: center;
+    line-height: 1.6;
+}
+.service_block{
+    padding-right: 5.7rem;
+}
 
 
 
 @media screen and (min-width:768px) {
+
+    .footer{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        
+    }
     .grid--1x3{
         grid-template-columns: repeat(3, 2fr );
         gap: 2rem;
     }   
     
     
+
     .footer__heading p{
         font-size: 2.1rem;
     }
