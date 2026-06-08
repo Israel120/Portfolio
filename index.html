@@ -3,7 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="google-site-verification" content="Vz8bsSYKImi2ZOb63yIakvQ_3YH6WA7qZffRwIxx8q4" />
+    <meta
+      name="google-site-verification"
+      content="Vz8bsSYKImi2ZOb63yIakvQ_3YH6WA7qZffRwIxx8q4"
+    />
     <title>IsraelWeb Portfolio</title>
     <meta
       name="description"
@@ -32,10 +35,47 @@
         <nav data-aos="fade-up">
           <ul class="navigation">
             <li><a href="">IsraelWeb</a></li>
-            <li><a href="">Home</a></li>
-            <li><a href="">Projects</a></li>
+            <li><a href="" class="home_left">Home</a></li>
+            <li class="dropdown">
+              <a href="#" class="navigation_left"
+                >Projects <i class="fa-solid fa-caret-down"></i
+              ></a>
+
+              <ul class="dropdown-menu">
+                <li>
+                  <a
+                    href="https://skyline-estates-site.vercel.app/"
+                    target="_blank"
+                    >Business Landing Page</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://stellar-cactus-611ea2.netlify.app/"
+                    target="_blank"
+                    >Salon Website</a
+                  >
+                </li>
+                <li>
+                  <a href="https://project3.com" target="_blank"
+                    >Airline Booking</a
+                  >
+                </li>
+                <li>
+                  <a href="https://naijaweb-gilt.vercel.app/" target="_blank"
+                    >Naijaweb</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://royal-strands-umber.vercel.app/"
+                    target="_blank"
+                    >Royal stand Salon</a
+                  >
+                </li>
+              </ul>
+            </li>
             <li><a href="https://wa.me/2349152252808">Hire me</a></li>
-           
           </ul>
         </nav>
       </section>
@@ -52,16 +92,14 @@
           user experiences. From front-end design to database integration, I'm
           committed to learning and growing as a full-stack developer.
         </p>
-        <a href="" class="btn primary--color btn--streched">View My Projects</a>
+        <!-- <a href="" class="btn primary--color btn--streched">View My Projects</a> -->
       </div>
       <div class="image__container"></div>
     </section>
 
     <section class="block grid grid--1x2">
       <div class="block__content">
-        <h2 class="block__heading" data-aos="fade-up">
-         Skills
-        </h2>
+        <h2 class="block__heading" data-aos="fade-up">Skills</h2>
         <p data-aos="zoom-in-up">
           I am an aspiring full-stack web developer passionate about creating
           responsive websites and practical digital solutions. With experience
@@ -70,9 +108,9 @@
           dedicated to continuous learning and committed to growing into a
           professional software developer.
         </p>
-        <div class="block__rating">
-          <span class="block--basic">Html</span> <span block--stage>95%</span>
-          <input class="input" type="range" />
+        <!-- <div class="block__rating">
+          <span class="block--basic ">Html</span> <span block--stage>95%</span>
+          <input class="input rangeBtn" type="range" />
 
           <span class="block--basic">CSS</span> <span block--stage>85%</span>
           <input class="input" type="range" />
@@ -80,10 +118,45 @@
           <span class="block--basic">JavaScript</span>
           <span block--stage>70%</span>
           <input class="input" type="range" />
+        </div> -->
+        <div class="skills_block">
+          <div class="skill">
+            <div class="skill-info">
+              <span>HTML</span>
+              <span>95%</span>
+            </div>
+
+            <div class="progress">
+              <div class="progress-bar html"></div>
+            </div>
+          </div>
+          <!-- second skills  -->
+          <div class="skill">
+            <div class="skill-info">
+              <span>CSS</span>
+              <span>85%</span>
+            </div>
+
+            <div class="progress">
+              <div class="progress-bar css"></div>
+            </div>
+          </div>
+          <!-- third skills  -->
+          <div class="skill">
+            <div class="skill-info">
+              <span>JavaScript</span>
+              <span>75%</span>
+            </div>
+
+            <div class="progress">
+              <div class="progress-bar JavaScript"></div>
+            </div>
+          </div>
         </div>
       </div>
+      <a href="" class="btn primary--color btn--streched">View My Projects</a>
 
-      <div class="image__container"></div>
+      <!-- <div class="image__container"></div> -->
     </section>
 
     <section class="card">
@@ -174,7 +247,7 @@
     <footer class="grid grid--1x3 footer">
       <div>
         <h4 class="footer__heading">About Me</h4>
-        <p class="footer__content">
+        <p class="footer__content footer_width">
           I am an aspiring full-stack web developer passionate about building
           responsive websites and practical digital solutions. I enjoy creating
           clean user interfaces, solving problems with code, and continuously
@@ -182,7 +255,7 @@
         </p>
       </div>
 
-      <div>
+      <div class="service_block">
         <h4 class="footer__heading">Services</h4>
         <div class="footer__content footer__service">
           <p>
@@ -233,7 +306,5 @@
     <script>
       AOS.init();
     </script>
-
-    
   </body>
 </html>
